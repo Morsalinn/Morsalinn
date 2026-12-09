@@ -1,4 +1,4 @@
-# Hi there, I'm Md Morsalin Islam 👋
+# Hi there, I'm Md Morsalin Islam 
 
 ### 🎓 BSc Student | Electronics and Communication Engineering (ECE)
 ### 🔬 Electronics | Artificial Intelligence | Computer Vision | Internet of Things (IoT)
