@@ -20,34 +20,37 @@ I enjoy developing intelligent systems, exploring emerging technologies, conduct
 - IoT-based Intelligent Systems
 - Multimodal Learning and Feature Fusion
 
-## 🔌 Electronics & Hardware
+## 💻 Technical Skills
 
-Basic Electronics
+### 🔌 Electronics & Hardware
+- Basic Electronics
+- Arduino
+- Raspberry Pi
+- ESP32
+- ESP8266
+- ESP32-S3
+- Gas Sensors
+- Temperature Sensors
 
-Arduino
+### ⚙️ IoT & Embedded Systems
+- Internet of Things (IoT)
+- Embedded Systems
+- Microcontroller-based Systems
+- Sensor-based Monitoring Systems
 
-Raspberry Pi
-
-ESP32
-
-ESP8266
-
-ESP32-S3
-
-Gas Sensors
-
-Temperature Sensors
-
-**Programming**
+### 💻 Programming
 - Python
 
-**AI & Machine Learning**
+### 🤖 AI, Machine Learning & Deep Learning
 - TensorFlow
 - PyTorch
 - Scikit-learn
 - Convolutional Neural Networks (CNN)
+- Image Classification
+- Machine Learning Model Development
+- Deep Learning Model Evaluation
 
-**Tools & Platforms**
+### 🛠️ Research Tools & Platforms
 - Git & GitHub
 - Kaggle
 - Google Colab
