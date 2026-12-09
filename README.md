@@ -54,7 +54,7 @@ I enjoy developing intelligent systems, exploring emerging technologies, conduct
 - Git & GitHub
 - Kaggle
 - Google Colab
-- Jupyter Notebook
+
 
 ## 🚀 Featured Projects
 
