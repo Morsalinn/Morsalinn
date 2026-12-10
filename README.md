@@ -1,7 +1,7 @@
-# Hi there, I'm Md Morsalin Islam 
+# Hi there, I'm Md Morsalin Islam
 
-### 🎓 BSc Student | Electronics and Communication Engineering (ECE)
-### 🔬 Electronics | Artificial Intelligence | Computer Vision | Internet of Things (IoT)
+🎓 **BSc Student | Electronics and Communication Engineering (ECE)**  
+🔬 **Electronics | Artificial Intelligence | Computer Vision | Internet of Things (IoT)**
 
 Welcome to my GitHub profile!
 
@@ -9,54 +9,47 @@ I am an undergraduate student in Electronics and Communication Engineering (ECE)
 
 I enjoy developing intelligent systems, exploring emerging technologies, conducting research experiments, and building practical, research-oriented projects.
 
-## 🔬 Research Interests
+---
 
-- Artificial Intelligence (AI)
-- Machine Learning (ML)
-- Deep Learning
-- Computer Vision
-- Internet of Things (IoT)
-- CNN-based Image Classification
-- IoT-based Intelligent Systems
-- Multimodal Learning and Feature Fusion
+## 🔬 Research Interests
+* Artificial Intelligence (AI)
+* Machine Learning (ML) & Deep Learning
+* Computer Vision & CNN-based Image Classification
+* Internet of Things (IoT) & Embedded Systems
+* Multimodal Learning and Feature Fusion
+
+---
 
 ## 💻 Technical Skills
 
 ### 🔌 Electronics & Hardware
-- Basic Electronics
-- Arduino
-- Raspberry Pi
-- ESP32
-- ESP8266
-- ESP32-S3
-- Gas Sensors
-- Temperature Sensors
+* Basic Electronics, Arduino, Raspberry Pi
+* ESP32, ESP8266, ESP32-S3
+* Gas Sensors, Temperature Sensors, Ultrasonic Sensors
 
 ### ⚙️ IoT & Embedded Systems
-- Internet of Things (IoT)
-- Embedded Systems
-- Microcontroller-based Systems
-- Sensor-based Monitoring Systems
+* Internet of Things (IoT)
+* Embedded Systems & Microcontroller-based Systems
+* Sensor-based Monitoring Systems & Robotics
 
 ### 💻 Programming
-- Python
+* Python, C/C++ (Embedded)
 
 ### 🤖 AI, Machine Learning & Deep Learning
-- TensorFlow
-- PyTorch
-- Scikit-learn
-- Convolutional Neural Networks (CNN)
-- Image Classification
-- Machine Learning Model Development
-- Deep Learning Model Evaluation
+* TensorFlow, PyTorch, Scikit-learn
+* Convolutional Neural Networks (CNN)
+* Image Classification, Model Development & Evaluation
 
 ### 🛠️ Research Tools & Platforms
-- Git & GitHub
-- Kaggle
-- Google Colab
+* Git & GitHub, Kaggle, Google Colab
 
+---
 
 ## 🚀 Featured Projects
+
+### 🤖 Smart Autonomous & Bluetooth Controlled Floor Cleaning, Drying & Obstacle Avoidance Robot
+An embedded systems and robotics project featuring **Dual-Mode Operation (Autonomous & Bluetooth Smartphone Control)**, **Water Pumping**, **Floor Drying**, and **Obstacle Avoidance**.
+* 🎥 **Watch Demo:** [YouTube Video Demonstration](https://www.youtube.com/watch?v=0IPxC-lMiBk&list=PLp8eFT_LqNDtIdMoLthOkNBrmjNClgWw3)
 
 ### 🧠 Brain Tumor Classification from MRI
 
